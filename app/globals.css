@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eceff3; color: #1b2430; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 8.27in; margin: 0 auto; padding: 24px 12px; }
+h1, h2 { margin: 0 0 4px; line-height: 1.25; }
+h1 { font-size: 24px; } h2 { font-size: 18px; }
+p { margin: 0 0 12px; }
+.panel { background: #fff; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+.panel ul { margin: 8px 0 16px; padding-left: 20px; }
+.panel li { margin-bottom: 6px; }
+label { display: block; font-weight: 600; margin-bottom: 14px; }
+input { display: block; width: 100%; margin-top: 4px; padding: 10px; font: inherit; border: 1px solid #8793a3; border-radius: 6px; }
+button { padding: 12px 20px; font: inherit; font-weight: 600; color: #fff; background: #1d4f91; border: 0; border-radius: 6px; cursor: pointer; }
+button:disabled { background: #66717f; cursor: wait; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+.hint { color: #55606e; font-size: 14px; margin: 8px 0 0; }
+.error { color: #a31621; font-weight: 600; margin: 8px 0 0; }
+
+.sheet { width: 100%; border-collapse: collapse; background: #fff; color: #000; font: 13pt/23pt Cambria, Caladea, serif; }
+.sheet td { padding: 0 min(1in, 6vw); }
+.sheet thead td, .sheet tfoot td { height: min(1in, 6vw); }
+.sheet header { font: bold 12pt/14pt "Times New Roman", serif; text-align: center; }
+.total { text-align: right; font-weight: bold; }
+.bold { font-weight: bold; }
+.row { display: grid; grid-template-columns: 0.5in minmax(0, 1fr); }
+.heading { display: flex; justify-content: space-between; gap: 12px; }
+.passage { text-align: justify; }
+.options { display: grid; }
+.c4 { grid-template-columns: repeat(auto-fill, minmax(1.4in, 1fr)); }
+.c2 { grid-template-columns: repeat(auto-fill, minmax(2.6in, 1fr)); }
+.edit { border-radius: 3px; }
+.edit:hover { background: #fff3c4; }
+.edit:focus { background: #fff3c4; outline: 2px solid #1d4f91; }
+.edit:empty { display: inline-block; min-width: 4em; border-bottom: 1px dashed #8793a3; }
+
+@media print {
+  @page { size: A4; margin: 0; }
+  body { background: none; }
+  main { max-width: none; padding: 0; }
+  .panel, .blank { display: none; }
+  .sheet td { padding: 0 1in; }
+  .sheet thead td, .sheet tfoot td { height: 1in; }
+  .question { break-inside: avoid; }
+  .keep { break-after: avoid; }
+}

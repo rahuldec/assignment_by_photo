@@ -1,0 +1,266 @@
+{
+ "className": "VII",
+ "subject": "Science",
+ "exam": "PT-2",
+ "assignmentNo": "1",
+ "sections": [
+  {
+   "kind": "mcq",
+   "title": "MCQs",
+   "marks": "10×1=10",
+   "passage": "",
+   "questions": [
+    {
+     "text": "Which property allows copper to be used in electrical wiring?",
+     "reason": "",
+     "options": [
+      "Malleability",
+      "Conductivity",
+      "Sonority",
+      "Lustre"
+     ]
+    },
+    {
+     "text": "Which of the following non-metals is used as an antiseptic for cleaning wounds?",
+     "reason": "",
+     "options": [
+      "Iodine",
+      "Phosphorus",
+      "Carbon",
+      "Oxygen"
+     ]
+    },
+    {
+     "text": "Adolescence usually begins around the age of",
+     "reason": "",
+     "options": [
+      "2 years",
+      "10 years",
+      "20 years",
+      "50 years"
+     ]
+    },
+    {
+     "text": "The bleeding during a menstrual cycle usually lasts for",
+     "reason": "",
+     "options": [
+      "5–10 days",
+      "3–7 days",
+      "15–20 days",
+      "1–2 days"
+     ]
+    },
+    {
+     "text": "The time period of a pendulum is expressed in",
+     "reason": "",
+     "options": [
+      "Hour",
+      "Minute",
+      "Second",
+      "All of these"
+     ]
+    },
+    {
+     "text": "Which object allows light to pass through it completely without scattering?",
+     "reason": "",
+     "options": [
+      "Tinted window",
+      "Frosted glass",
+      "Clear glass",
+      "Wax paper"
+     ]
+    },
+    {
+     "text": "Which of these objects reflects light?",
+     "reason": "",
+     "options": [
+      "The Sun",
+      "The Moon",
+      "A glowing bulb",
+      "Burning wood"
+     ]
+    },
+    {
+     "text": "The Earth’s axis is tilted by",
+     "reason": "",
+     "options": [
+      "90°",
+      "0°",
+      "23.5°",
+      "45°"
+     ]
+    },
+    {
+     "text": "Which phase of the Moon occurs when it is between the Earth and the Sun?",
+     "reason": "",
+     "options": [
+      "Full Moon",
+      "New Moon",
+      "First Quarter",
+      "Last Quarter"
+     ]
+    },
+    {
+     "text": "The nature of the image formed by a plane mirror is",
+     "reason": "",
+     "options": [
+      "Always virtual",
+      "Always inverted",
+      "Always real",
+      "Real and virtual"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "assertion",
+   "title": "Assertion / Reason",
+   "marks": "4×1=4",
+   "passage": "",
+   "questions": [
+    {
+     "text": "An image formed by a plane mirror is laterally inverted.",
+     "reason": "Plane mirrors reflect light at irregular angles.",
+     "options": []
+    },
+    {
+     "text": "The Moon is a luminous object.",
+     "reason": "The Moon does not give off its own light.",
+     "options": []
+    },
+    {
+     "text": "Adolescents experience rapid physical and emotional changes.",
+     "reason": "This is due to increased production of hormones during puberty.",
+     "options": []
+    },
+    {
+     "text": "Magnesium oxide turns blue litmus paper red.",
+     "reason": "Magnesium oxide is basic in nature.",
+     "options": []
+    }
+   ]
+  },
+  {
+   "kind": "short",
+   "title": "Short Questions / Answers",
+   "marks": "6×2=12",
+   "passage": "",
+   "questions": [
+    {
+     "text": "Why are non-metals important in our lives?",
+     "reason": "",
+     "options": []
+    },
+    {
+     "text": "Discuss the sources of Vitamin B12.",
+     "reason": "",
+     "options": []
+    },
+    {
+     "text": "What happens when an opaque object blocks the path of light?",
+     "reason": "",
+     "options": []
+    },
+    {
+     "text": "What conditions are necessary for the rusting of iron? Explain.",
+     "reason": "",
+     "options": []
+    },
+    {
+     "text": "We should avoid taking medicines unless prescribed by a doctor. Explain.",
+     "reason": "",
+     "options": []
+    },
+    {
+     "text": "Why does the Sun appear to rise in the East and set in the West?",
+     "reason": "",
+     "options": []
+    }
+   ]
+  },
+  {
+   "kind": "long",
+   "title": "Long Questions / Answers",
+   "marks": "3×3=9",
+   "passage": "",
+   "questions": [
+    {
+     "text": "Differentiate between metals and non-metals.",
+     "reason": "",
+     "options": []
+    },
+    {
+     "text": "Explain the solar eclipse with a diagram.",
+     "reason": "",
+     "options": []
+    },
+    {
+     "text": "Explain with a diagram how lateral inversion occurs in a plane mirror.",
+     "reason": "",
+     "options": []
+    }
+   ]
+  },
+  {
+   "kind": "case",
+   "title": "Case study",
+   "marks": "5×1=5",
+   "passage": "Aarav and his family travelled by car to a nearby town. Before starting, Aarav noted that the odometer reading was 12,500 km. They reached the town after 2 hours, and the odometer reading was then 12,600 km. On a straight highway, the car covered equal distances in equal intervals of time for a while. Near the town, there was heavy traffic, so the car had to slow down and stop many times. Aarav noticed that the speedometer reading kept changing in the traffic.",
+   "questions": [
+    {
+     "text": "What was the total distance travelled by the car?",
+     "reason": "",
+     "options": [
+      "25 km",
+      "50 km",
+      "100 km",
+      "200 km"
+     ]
+    },
+    {
+     "text": "What was the average speed of the car?",
+     "reason": "",
+     "options": [
+      "50 km/h",
+      "100 km/h",
+      "150 km/h",
+      "200 km/h"
+     ]
+    },
+    {
+     "text": "Which instrument shows the speed of a car at any moment?",
+     "reason": "",
+     "options": [
+      "Odometer",
+      "Speedometer",
+      "Thermometer",
+      "Compass"
+     ]
+    },
+    {
+     "text": "What type of motion did the car have on the straight highway?",
+     "reason": "",
+     "options": [
+      "Circular motion",
+      "Oscillatory motion",
+      "Non-uniform linear motion",
+      "Uniform linear motion"
+     ]
+    },
+    {
+     "text": "Why was the motion of the car non-uniform in the traffic?",
+     "reason": "",
+     "options": [
+      "It covered equal distances in equal intervals of time.",
+      "It covered unequal distances in equal intervals of time.",
+      "It did not move at all.",
+      "It moved in a circle."
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "Case study: only the heading was in the photos, so the passage and questions were written for you."
+ ]
+}
